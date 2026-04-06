@@ -1,0 +1,230 @@
+services:
+  - type: web
+    name: svc-01
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-01
+
+  - type: web
+    name: svc-02
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-02
+
+  - type: web
+    name: svc-03
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-03
+
+  - type: web
+    name: svc-04
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-04
+
+  - type: web
+    name: svc-05
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-05
+
+  - type: web
+    name: svc-06
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-06
+
+  - type: web
+    name: svc-07
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-07
+
+  - type: web
+    name: svc-08
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-08
+
+  - type: web
+    name: svc-09
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-09
+
+  - type: web
+    name: svc-10
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-10
+
+  - type: web
+    name: svc-11
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-11
+
+  - type: web
+    name: svc-12
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-12
+
+  - type: web
+    name: svc-13
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-13
+
+  - type: web
+    name: svc-14
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-14
+
+  - type: web
+    name: svc-15
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-15
+
+  - type: web
+    name: svc-16
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-16
+
+  - type: web
+    name: svc-17
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-17
+
+  - type: web
+    name: svc-18
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-18
+
+  - type: web
+    name: svc-19
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-19
+
+  - type: web
+    name: svc-20
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-20
+
+  - type: web
+    name: svc-21
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-21
+
+  - type: web
+    name: svc-22
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-22
+
+  - type: web
+    name: svc-23
+    runtime: node
+    plan: free
+    buildCommand: echo "no build"
+    startCommand: node server.js
+    envVars:
+      - key: SERVICE_NAME
+        value: svc-23
